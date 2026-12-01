@@ -79,6 +79,8 @@
       <li>Keine Werbung, kein Werbe-Tracking, kein Verkauf von Daten.</li>
       <li><strong>Keine Dauer-Ortung:</strong> Der Standort wird höchstens im Moment von „Arbeit starten“, „Weiter“ und
         „Fertig“ einmal bestimmt — und nur, wenn der Betrieb das eingeschaltet hat. Nie im Hintergrund.</li>
+      <li><strong>Arbeitszeit ohne Standort:</strong> Die Zeiterfassung speichert Beginn, Ende, Pausen und die Zeit je
+        Kunde — nie einen Standort.</li>
       <li>Ihre Daten liegen in Ihrem Konto (EU-Rechenzentrum) und gehören Ihrem Betrieb.</li>
       <li>Konto-Löschung jederzeit direkt in der App (Mehr → Einstellungen → Konto löschen).</li>
     </ul>
@@ -93,21 +95,40 @@
       Kunden (Name, Telefon, Adresse, Notiz). Für den Pin auf der Karte im Dashboard wird die Adresse einmalig beim Speichern in Koordinaten umgerechnet (siehe Abschnitt 4, OpenStreetMap). Monteure
       sehen nur die ihnen zugewiesenen Aufträge (und offene Aufträge, falls der Chef das erlaubt), keine Kundenliste.
       Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
-    <h3>c) Status, Arbeitszeit und Verlauf</h3>
+    <h3>c) Status, Auftragszeit und Verlauf</h3>
     <p>Tippt ein Monteur „Gesehen“, „Arbeit starten“, „Pause“, „Weiter“ oder „Fertig“, speichern wir den Zeitpunkt, wer es
       war und – bei „Fertig“ – Ergebnis, Notiz und Fotos. Daraus rechnet unser Server die Arbeitszeit je Auftrag; Chef und
       Büro können sie mit Vermerk korrigieren. Jede Änderung steht in einem unveränderlichen Verlauf. Zweck: Planung und
       Nachweis der Auftragsabwicklung im Betrieb. Rechtsgrundlage: Art. 6 Abs. 1 lit. b und f DSGVO; für Beschäftigte
       zusätzlich die arbeitsrechtlichen Grundlagen des Betriebs. Die Zeiten je Auftrag ersetzen keine gesetzliche
-      Arbeitszeitaufzeichnung.</p>
-    <h3>d) Standort</h3>
-    <p>Nur wenn der Chef „Standort mitsenden“ eingeschaltet hat (Standard: an, jederzeit abschaltbar) und Sie die
+      Arbeitszeitaufzeichnung — dafür gibt es die Zeiterfassung (Abschnitt 3 d).</p>
+    <h3>d) Arbeitszeit (Zeiterfassung)</h3>
+    <p>Hat der Betrieb die Zeiterfassung eingeschaltet, speichern wir für jede Person, die sie nutzt, die Zeitblöcke ihres
+      Arbeitstags: Beginn und Ende, die Art (beim Kunden — mit Auftrag und Kunde —, Fahrt &amp; Sonstiges, Arbeit im Büro,
+      Pause) und den Namen. Die Blöcke entstehen beim Tippen auf „Arbeit starten“, „Pause“, „Fertig“, „Tag beginnen“ und
+      „Feierabend“. Von Hand gewählte oder später geänderte Uhrzeiten sind gekennzeichnet. Korrigieren Chef oder Büro eine
+      Zeit, tragen sie eine nach oder streichen sie, speichern wir in einem unveränderlichen Verlauf, wer das wann getan hat,
+      den alten und den neuen Wert und den Grund. Zeiten, die erst mehr als 8 Tage nach ihrem Beginn bei uns eingehen,
+      kennzeichnet unser Server mit dem Eingangszeitpunkt. <strong>Die Zeiterfassung speichert keinen Standort.</strong>
+      Die Zeiten sehen die Person selbst sowie Chef und Büro des Betriebs, andere Monteure nicht. Eine
+      Feierabend-Erinnerung um 20 Uhr plant die App nur auf Ihrem Gerät (abschaltbar).</p>
+    <p>Zweck: die Aufzeichnung der Arbeitszeit, zu der der Betrieb als Arbeitgeber verpflichtet ist (in Österreich § 26
+      AZG; in Deutschland die Pflicht zur Erfassung der Arbeitszeit nach § 3 Abs. 2 Nr. 1 ArbSchG, § 16 Abs. 2 ArbZG und je
+      nach Branche § 17 MiLoG; in der Schweiz Art. 73 ArGV 1), sowie Stundenzettel für Kunden. Rechtsgrundlage: Art. 6
+      Abs. 1 lit. c DSGVO (rechtliche Verpflichtung des Betriebs), für Stundenzettel Art. 6 Abs. 1 lit. b DSGVO.
+      Verantwortlich ist der Betrieb; wir verarbeiten die Zeiten in seinem Auftrag (<a href="avv.html">AVV</a>). Hat Ihr
+      Betrieb einen Betriebsrat, kann für die Zeiterfassung eine Betriebsvereinbarung bzw. dessen Mitbestimmung nötig sein
+      — darum kümmert sich der Betrieb.</p>
+    <h3>e) Standort</h3>
+    <p>Nur wenn der Chef „Standort mitsenden“ eingeschaltet hat (für Betriebe ab Dezember 2026 standardmäßig aus; vor dem
+      Einschalten weist die App den Chef darauf hin, sein Team zu informieren und die Zustimmung einzuholen; jederzeit
+      abschaltbar) und Sie die
       Berechtigung „beim Verwenden der App“ erteilt haben, bestimmt die App beim Tippen auf „Arbeit starten“, „Weiter“ und
       „Fertig“ <strong>einmal</strong> Ihre Position (Breiten-/Längengrad, Genauigkeit) und speichert sie im Verlauf
       dieses Auftrags. Sonst findet <strong>keine Ortung</strong> statt — insbesondere keine Aufzeichnung von Wegen und
       keine Ortung im Hintergrund. Ohne Berechtigung bleibt die App voll nutzbar. Rechtsgrundlage: Art. 6 Abs. 1 lit. b
       und f DSGVO (Nachweis, dass vor Ort gearbeitet wurde).</p>
-    <h3>e) Mitteilungen</h3>
+    <h3>f) Mitteilungen</h3>
     <p>Damit Sie über neue, geänderte oder erledigte Aufträge informiert werden, speichern wir eine Push-Kennung Ihres
       Geräts. Die Mitteilungen (Auftragstitel, Termin, Adresse bzw. Name, Arbeitszeit und Ergebnis) werden über den Push-Dienst von Expo
       und weiter über Apple bzw. Google zugestellt. Freie Notizen, etwa zu einer Absage oder zum Abschluss eines Auftrags,
@@ -122,13 +143,13 @@
       wird sie dort entfernt. Schicken Sie sich über die App eine Test-Mitteilung (höchstens dreimal pro
       Stunde), speichern wir dafür den Zeitpunkt des Tests; nach einem Tag wird er beim nächsten Test gelöscht, spätestens
       mit Ihrem Konto. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
-    <h3>f) Käufe</h3>
+    <h3>g) Käufe</h3>
     <p>Abonnements werden über Google Play bzw. den Apple App Store abgewickelt; die Stores verarbeiten Zahlungsdaten in
       eigener Verantwortung, wir erhalten keine Zahlungsdaten. Zur Verwaltung des Kaufstatus nutzen wir RevenueCat; als
       Kauf-Kennung dient ein nicht umkehrbarer Prüfwert (SHA-256) Ihrer E-Mail-Adresse statt der Adresse selbst. Unser
       Server fragt damit die gebuchte Team-Stufe ab. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
 
-    <h3>g) Rückmeldungen („Fehler melden“, „Verbesserung vorschlagen“)</h3>
+    <h3>h) Rückmeldungen („Fehler melden“, „Verbesserung vorschlagen“)</h3>
     <p>Wenn Sie uns in der App eine Rückmeldung schicken, speichern wir Ihren Text, den Zeitpunkt, die App-Version,
       Gerätetyp und Betriebssystem sowie die Kennung und E-Mail-Adresse Ihres Kontos, damit wir antworten können.
       Bei „Fehler melden“ hängt die App (ab Version 1.0.11) zusätzlich die letzten technischen Fehlermeldungen an, die
@@ -142,7 +163,7 @@
 
     <h2>4. Auftragsverarbeiter &amp; Empfänger</h2>
     <ul>
-      <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapur; Datenbank, Anmeldung, Dateispeicher, Server-Funktionen; Datenregion EU/Frankfurt; EU-Standardvertragsklauseln) — speichert Konto-, Team-, Auftrags- und Kundendaten, den Verlauf, die Mitteilungen der letzten 30 Tage sowie Fotos.</li>
+      <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapur; Datenbank, Anmeldung, Dateispeicher, Server-Funktionen; Datenregion EU/Frankfurt; EU-Standardvertragsklauseln) — speichert Konto-, Team-, Auftrags- und Kundendaten, die Arbeitszeiten (Zeiterfassung), den Verlauf, die Mitteilungen der letzten 30 Tage sowie Fotos.</li>
       <li><strong>Brevo</strong> (Sendinblue SAS, Frankreich) — Versand der Anmelde-, Bestätigungs- und Passwort-Mails; erhält E-Mail-Adresse und Mailinhalt. Verarbeitung in der EU.</li>
       <li><strong>Expo</strong> (650 Industries, Inc., USA) — Zustellung der Push-Mitteilungen über Google Firebase Cloud Messaging bzw. den Apple Push Notification Service; erhält die Push-Kennung und den Mitteilungstext. Übermittlung in die USA auf Grundlage der EU-Standardvertragsklauseln.</li>
       <li><strong>RevenueCat</strong> (RevenueCat, Inc., USA) — Verwaltung des Kaufstatus; erhält die Kauf-Kennung (SHA-256 der E-Mail) und die Kaufbelege der Stores. Übermittlung in die USA auf Grundlage der EU-Standardvertragsklauseln bzw. des EU-US Data Privacy Framework.</li>
@@ -156,15 +177,21 @@
 
     <h2>5. Speicherdauer</h2>
     <p>Die Daten bleiben gespeichert, solange das Konto des Betriebs besteht; die Übersicht der Mitteilungen reicht nur
-      30 Tage zurück (Abschnitt 3 e). Gelöschte Aufträge werden ausgeblendet und mit
+      30 Tage zurück (Abschnitt 3 f). Gelöschte Aufträge werden ausgeblendet und mit
       dem Betrieb endgültig entfernt. Verlässt ein Monteur oder Büro-Mitglied den Betrieb, bleiben dessen bearbeitete
       Aufträge beim Betrieb. Gesetzliche Aufbewahrungspflichten bleiben unberührt.</p>
+    <p>Arbeitszeiten (Abschnitt 3 d) bleiben gespeichert, solange der Betrieb besteht, damit er seine
+      Aufbewahrungspflichten erfüllen kann (etwa zwei Jahre nach § 16 Abs. 2 ArbZG und § 17 MiLoG, fünf Jahre nach Art. 73
+      ArGV 1). Löscht ein Monteur oder Büro-Mitglied sein Konto, bleiben seine Arbeitszeiten mit seinem Namen beim Betrieb,
+      aber ohne Verbindung zu seinem Konto. Löscht der Chef den Betrieb, werden auch die Arbeitszeiten gelöscht; die App
+      weist vorher darauf hin, sie als PDF zu sichern. Gestrichene Zeiten bleiben als gestrichen sichtbar und zählen nicht.</p>
 
     <h2>6. Ihre Rechte</h2>
     <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und
       Widerspruch (Art. 15–21 DSGVO) sowie das Recht auf Beschwerde bei der Österreichischen Datenschutzbehörde
       (<a href="https://www.dsb.gv.at" target="_blank" rel="noopener">www.dsb.gv.at</a>). Als Beschäftigter eines Betriebs
-      wenden Sie sich für Daten aus Ihrer Arbeit zunächst an Ihren Betrieb.</p>
+      wenden Sie sich für Daten aus Ihrer Arbeit zunächst an Ihren Betrieb. Ihre eigenen Arbeitszeiten können Sie jederzeit
+      in der App ansehen und als Arbeitszeitbuch (PDF) ausgeben.</p>
 
     <h2>7. Konto löschen</h2>
     <p>Direkt in der App unter <strong>Mehr → Einstellungen → Konto löschen</strong> oder per E-Mail —
