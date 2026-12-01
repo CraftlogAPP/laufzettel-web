@@ -1,6 +1,6 @@
 # Laufzettel
 
-> Laufzettel ist eine App von Dexware. Aufträge aufs Handy deiner Monteure: gesehen, läuft, fertig mit Uhrzeit, Fotos und Arbeitszeit. Pinnwand und „Wer ist wo“. Gratis für Chef + 1 Monteur. Laufzettel kommt bald zu Google Play. Pro 9,99 € im Monat.
+> Laufzettel ist eine App von Dexware. Aufträge aufs Handy deiner Monteure: gesehen, läuft, fertig mit Uhrzeit, Fotos und Arbeitszeit. Pinnwand und „Wer ist wo“. Gratis für Chef + 1 Monteur. Android-App bei Google Play, für iPhone und iPad bald. Pro 9,99 € im Monat.
 
 Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Angaben auf https://laufzettel.dexware.app/. Anbieter: Dexware (https://dexware.app/), Kontakt: support@dexware.app.
 
@@ -9,6 +9,15 @@ Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Anga
 - Wer ist wo und Pinnwand: Je Monteur auf einen Blick: bei Familie Maier seit 08:03, Pause oder frei; im Browser jeder Auftrag als Pin auf der Karte. Auf der Pinnwand eine Spalte je Monteur plus „nicht zugewiesen“: im Browser per Ziehen, in der App per langem Druck verteilen.
 - Drei große Knöpfe: „Route“ öffnet die Karten-App, „Anrufen“ wählt den Kunden, der Hauptknopf heißt Arbeit starten, Pause oder Fertig. Beim Fertig bis zu 6 Fotos und eine Notiz, „Folgetermin nötig“ legt beim Chef einen Entwurf an.
 - Arbeitszeit von selbst: Gezählt wird von Start bis Pause oder Fertig, ohne Stempeluhr-Formular. Im Browser je Monteur für Woche oder Monat als CSV oder PDF. Im Funkloch wartet jeder Tipp am Handy und geht mit der echten Uhrzeit raus.
+
+## Am PC im Dexware-Dashboard
+
+Du planst am Computer, deine Monteure arbeiten in der App. Was draußen passiert, erscheint auf der Pinnwand von selbst — mit demselben Konto, ohne Installation.
+
+- Eine Spalte je Monteur: Tag oder Woche, dazu „Nicht zugewiesen“. Karte ziehen, um sie umzuverteilen.
+- Live-Stand: Neu, gesehen, läuft, Pause, erledigt — die Pinnwand aktualisiert sich von selbst.
+- Erledigt mit Fotos: Fertige Aufträge mit Verlauf, Fotos und Zeit, filterbar und als Excel-Datei.
+- Zeiten je Monteur: Summe für Woche oder Monat, aufklappbar je Auftrag, als CSV oder zum Drucken.
 
 ## Für wen
 
@@ -39,6 +48,8 @@ Für Handwerk, Reinigung, Hausmeister & Montage.
 - [Startseite](https://laufzettel.dexware.app/): Funktionen, Preise, häufige Fragen
 - [Preise](https://laufzettel.dexware.app/#preise): Gratis, Pro und Stufen nach Teamgröße
 - [Häufige Fragen](https://laufzettel.dexware.app/#faq)
+- [Dexware-Dashboard](https://dashboard.dexware.app/app/laufzettel/pinnwand): am PC im Browser, mit demselben Konto
+- [Google Play](https://play.google.com/store/apps/details?id=com.laufzettel.app): Android-App
 - [Dexware](https://dexware.app/): alle Apps von Dexware
 
 ## Ratgeber
