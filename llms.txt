@@ -1,6 +1,6 @@
 # Laufzettel
 
-> Laufzettel ist eine App von Dexware. Aufträge aufs Handy deiner Monteure: gesehen, läuft, fertig mit Uhrzeit, Fotos und Arbeitszeit. Pinnwand und „Wer ist wo“. Gratis für Chef + 1 Monteur. Android-App bei Google Play, für iPhone und iPad bald. Pro 9,99 € im Monat.
+> Laufzettel ist eine App von Dexware. Aufträge aufs Handy deiner Monteure: gesehen, läuft, fertig mit Uhrzeit, Fotos und Arbeitszeit. Pinnwand und „Wer ist wo“. Gratis für Chef + 1 Monteur. Android-App bei Google Play, für iPhone und iPad bald. Team-Abo ab 9,99 € im Monat (Team 5).
 
 Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Angaben auf https://laufzettel.dexware.app/. Anbieter: Dexware (https://dexware.app/), Kontakt: support@dexware.app.
 
@@ -26,7 +26,7 @@ Für Handwerk, Reinigung, Hausmeister & Montage.
 ## Preise
 
 - Gratis (für immer): Chef + 1 Monteur; Bis 5 Büro-Plätze inklusive; Übersicht „Wer ist wo“ und Pinnwand; Arbeitszeit, Fotos und Verlauf
-- Pro: 9,99 € im Monat (Team 5 · bis 5 Monteure). Enthält: Bis 5 Monteure (Team 15 und 40 unten); Bis 5 Büro-Plätze inklusive; Alles aus Free
+- Team 5: 9,99 € im Monat (bis 5 Monteure). Enthält: Bis 5 Monteure (Team 15 und 40 unten); Bis 5 Büro-Plätze inklusive; Alles aus Free
 - Stufen nach Teamgröße (ein Abo pro Betrieb, Monteure und Büro treten mit dem Team-Code bei und brauchen kein eigenes Abo):
   - Gratis (Chef + 1 Monteur): 0 € im Monat
   - Team 5 (bis 5 Monteure): 9,99 € im Monat
