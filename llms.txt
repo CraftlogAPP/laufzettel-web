@@ -46,7 +46,7 @@ Für Handwerk, Reinigung, Hausmeister & Montage.
 ## Seiten
 
 - [Startseite](https://laufzettel.dexware.app/): Funktionen, Preise, häufige Fragen
-- [Preise](https://laufzettel.dexware.app/#preise): Gratis, Pro und Stufen nach Teamgröße
+- [Preise](https://laufzettel.dexware.app/#preise): Gratis und Stufen nach Teamgröße
 - [Häufige Fragen](https://laufzettel.dexware.app/#faq)
 - [Dexware-Dashboard](https://dashboard.dexware.app/app/laufzettel/pinnwand): am PC im Browser, mit demselben Konto
 - [Google Play](https://play.google.com/store/apps/details?id=com.laufzettel.app): Android-App
