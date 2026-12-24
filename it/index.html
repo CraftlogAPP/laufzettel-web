@@ -84,6 +84,12 @@
     footer a:hover{color:var(--ink)}
     footer .langs{flex-basis:100%;gap:0 16px;padding-top:14px;border-top:1px solid var(--border)}
     footer .langs span{color:var(--ink)}
+    .bilder{padding:0 0 56px}
+    .reihe{display:grid;grid-template-columns:repeat(4,minmax(0,233px));justify-content:center;gap:20px}
+    .reihe img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--border)}
+    .reihe .blatt img{border-radius:10px;background:#fff}
+    .reihe figcaption{margin-top:12px;font-size:14.5px;font-weight:600;line-height:1.35;color:var(--muted);text-align:center}
+    @media(max-width:820px){.reihe{display:flex;justify-content:flex-start;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:0 24px;margin:0 -24px;padding:0 24px 10px}.reihe figure{flex:0 0 230px;scroll-snap-align:start}.reihe .blatt{flex-basis:325px}}
   </style>
 </head>
 <body>
@@ -96,6 +102,13 @@
       <p class="sub">Laufzettel è la scheda di lavoro digitale del tuo team: una bacheca dove il titolare appende gli interventi e li assegna. Il tecnico vede sul telefono dove andare, quando e cosa fare. Un tocco su «Inizia il lavoro», «Pausa» o «Fatto» e il titolare lo sa, senza telefonate.</p>
       <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.laufzettel.app&amp;hl=it&amp;referrer=utm_source%3Dlaufzettel-landing%26utm_medium%3Dweb%26utm_campaign%3Dit-kopf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
     </div></div>
+
+    <div class="bilder"><div class="wrap"><div class="reihe">
+      <figure><img src="/assets/shots/it/ueberblick-440.webp" srcset="/assets/shots/it/ueberblick-440.webp 440w, /assets/shots/it/ueberblick-660.webp 660w" sizes="(max-width: 820px) 230px, 233px" width="440" height="880" alt="Laufzettel: Chi è dove: per titolare e ufficio" loading="lazy" decoding="async" /><figcaption>Chi è dove: per titolare e ufficio</figcaption></figure>
+      <figure><img src="/assets/shots/it/auftrag-440.webp" srcset="/assets/shots/it/auftrag-440.webp 440w, /assets/shots/it/auftrag-660.webp 660w" sizes="(max-width: 820px) 230px, 233px" width="440" height="880" alt="Laufzettel: Un intervento in pochi secondi" loading="lazy" decoding="async" /><figcaption>Un intervento in pochi secondi</figcaption></figure>
+      <figure><img src="/assets/shots/it/heute-440.webp" srcset="/assets/shots/it/heute-440.webp 440w, /assets/shots/it/heute-660.webp 660w" sizes="(max-width: 820px) 230px, 233px" width="440" height="880" alt="Laufzettel: Per il tecnico: grande e semplice" loading="lazy" decoding="async" /><figcaption>Per il tecnico: grande e semplice</figcaption></figure>
+      <figure><img src="/assets/shots/it/fertig-440.webp" srcset="/assets/shots/it/fertig-440.webp 440w, /assets/shots/it/fertig-660.webp 660w" sizes="(max-width: 820px) 230px, 233px" width="440" height="880" alt="Laufzettel: Chiudi con una nota e le foto" loading="lazy" decoding="async" /><figcaption>Chiudi con una nota e le foto</figcaption></figure>
+    </div></div></div>
 
     <section id="features" class="soft"><div class="wrap">
       <h2>Cosa fa Laufzettel</h2>

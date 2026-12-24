@@ -84,6 +84,12 @@
     footer a:hover{color:var(--ink)}
     footer .langs{flex-basis:100%;gap:0 16px;padding-top:14px;border-top:1px solid var(--border)}
     footer .langs span{color:var(--ink)}
+    .bilder{padding:0 0 56px}
+    .reihe{display:grid;grid-template-columns:repeat(4,minmax(0,233px));justify-content:center;gap:20px}
+    .reihe img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--border)}
+    .reihe .blatt img{border-radius:10px;background:#fff}
+    .reihe figcaption{margin-top:12px;font-size:14.5px;font-weight:600;line-height:1.35;color:var(--muted);text-align:center}
+    @media(max-width:820px){.reihe{display:flex;justify-content:flex-start;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:0 24px;margin:0 -24px;padding:0 24px 10px}.reihe figure{flex:0 0 230px;scroll-snap-align:start}.reihe .blatt{flex-basis:325px}}
   </style>
 </head>
 <body>
@@ -96,6 +102,13 @@
       <p class="sub">Laufzettel är den digitala arbetsordern för ditt team: en tavla där chefen sätter upp jobben och fördelar dem. Montören ser i mobilen vart hen ska, när och vad som ska göras. Ett tryck på ”Starta arbetet”, ”Paus” eller ”Klar” och chefen vet, utan att ringa.</p>
       <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.laufzettel.app&amp;hl=sv&amp;referrer=utm_source%3Dlaufzettel-landing%26utm_medium%3Dweb%26utm_campaign%3Dsv-kopf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
     </div></div>
+
+    <div class="bilder"><div class="wrap"><div class="reihe">
+      <figure><img src="/assets/shots/sv/ueberblick-440.webp" srcset="/assets/shots/sv/ueberblick-440.webp 440w, /assets/shots/sv/ueberblick-660.webp 660w" sizes="(max-width: 820px) 230px, 233px" width="440" height="880" alt="Laufzettel: Vem är var: för chef och kontor" loading="lazy" decoding="async" /><figcaption>Vem är var: för chef och kontor</figcaption></figure>
+      <figure><img src="/assets/shots/sv/auftrag-440.webp" srcset="/assets/shots/sv/auftrag-440.webp 440w, /assets/shots/sv/auftrag-660.webp 660w" sizes="(max-width: 820px) 230px, 233px" width="440" height="880" alt="Laufzettel: Ett jobb på några sekunder" loading="lazy" decoding="async" /><figcaption>Ett jobb på några sekunder</figcaption></figure>
+      <figure><img src="/assets/shots/sv/heute-440.webp" srcset="/assets/shots/sv/heute-440.webp 440w, /assets/shots/sv/heute-660.webp 660w" sizes="(max-width: 820px) 230px, 233px" width="440" height="880" alt="Laufzettel: För montören: stort och enkelt" loading="lazy" decoding="async" /><figcaption>För montören: stort och enkelt</figcaption></figure>
+      <figure><img src="/assets/shots/sv/fertig-440.webp" srcset="/assets/shots/sv/fertig-440.webp 440w, /assets/shots/sv/fertig-660.webp 660w" sizes="(max-width: 820px) 230px, 233px" width="440" height="880" alt="Laufzettel: Klart med anteckning och foto" loading="lazy" decoding="async" /><figcaption>Klart med anteckning och foto</figcaption></figure>
+    </div></div></div>
 
     <section id="features" class="soft"><div class="wrap">
       <h2>Vad Laufzettel gör</h2>

@@ -82,6 +82,12 @@
     footer a:hover{color:var(--ink)}
     footer .langs{flex-basis:100%;gap:0 16px;padding-top:14px;border-top:1px solid var(--border)}
     footer .langs span{color:var(--ink)}
+    .bilder{padding:0 0 56px}
+    .reihe{display:grid;grid-template-columns:repeat(4,minmax(0,233px));justify-content:center;gap:20px}
+    .reihe img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--border)}
+    .reihe .blatt img{border-radius:10px;background:#fff}
+    .reihe figcaption{margin-top:12px;font-size:14.5px;font-weight:600;line-height:1.35;color:var(--muted);text-align:center}
+    @media(max-width:820px){.reihe{display:flex;justify-content:flex-start;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:0 24px;margin:0 -24px;padding:0 24px 10px}.reihe figure{flex:0 0 230px;scroll-snap-align:start}.reihe .blatt{flex-basis:325px}}
   </style>
 </head>
 <body>
@@ -94,6 +100,13 @@
       <p class="sub">A Laufzettel digitális munkalap a csapatodnak: tábla, amelyre a főnök kitűzi és kiosztja a munkákat. A szerelő a telefonján látja, hova és mikor kell mennie, és mi a teendő. Egy koppintás a „Munka indítása”, „Szünet” vagy „Kész” gombra, és a főnök telefonálás nélkül is tudja.</p>
       <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.laufzettel.app&amp;hl=hu&amp;referrer=utm_source%3Dlaufzettel-landing%26utm_medium%3Dweb%26utm_campaign%3Dhu-kopf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
     </div></div>
+
+    <div class="bilder"><div class="wrap"><div class="reihe">
+      <figure><img src="/assets/shots/hu/ueberblick-440.webp" srcset="/assets/shots/hu/ueberblick-440.webp 440w, /assets/shots/hu/ueberblick-660.webp 660w" sizes="(max-width: 820px) 230px, 233px" width="440" height="880" alt="Laufzettel: Merre jár a csapat: a főnöknek és az irodának" loading="lazy" decoding="async" /><figcaption>Merre jár a csapat: a főnöknek és az irodának</figcaption></figure>
+      <figure><img src="/assets/shots/hu/auftrag-440.webp" srcset="/assets/shots/hu/auftrag-440.webp 440w, /assets/shots/hu/auftrag-660.webp 660w" sizes="(max-width: 820px) 230px, 233px" width="440" height="880" alt="Laufzettel: Munka pár másodperc alatt" loading="lazy" decoding="async" /><figcaption>Munka pár másodperc alatt</figcaption></figure>
+      <figure><img src="/assets/shots/hu/heute-440.webp" srcset="/assets/shots/hu/heute-440.webp 440w, /assets/shots/hu/heute-660.webp 660w" sizes="(max-width: 820px) 230px, 233px" width="440" height="880" alt="Laufzettel: A szerelőnek: nagy és egyszerű" loading="lazy" decoding="async" /><figcaption>A szerelőnek: nagy és egyszerű</figcaption></figure>
+      <figure><img src="/assets/shots/hu/fertig-440.webp" srcset="/assets/shots/hu/fertig-440.webp 440w, /assets/shots/hu/fertig-660.webp 660w" sizes="(max-width: 820px) 230px, 233px" width="440" height="880" alt="Laufzettel: Befejezés jegyzettel és fotóval" loading="lazy" decoding="async" /><figcaption>Befejezés jegyzettel és fotóval</figcaption></figure>
+    </div></div></div>
 
     <section id="features" class="soft"><div class="wrap">
       <h2>Mit tud a Laufzettel</h2>
